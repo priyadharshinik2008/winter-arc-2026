@@ -16,4 +16,5 @@ Python
 
 ## Author
 Priyadharshini
-Today I am learning python 
+## New Learning
+Today I am learning Python.
